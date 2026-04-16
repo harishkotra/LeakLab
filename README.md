@@ -6,6 +6,13 @@ It is designed for live demos, workshops, and hackathons where you want to show 
 
 > Prompt-only safety is not security. Real safety comes from controlling data, context, and output.
 
+### Screenshots
+
+<img width="1562" height="1375" alt="screencapture-localhost-8501-2026-04-16-18_57_14" src="https://github.com/user-attachments/assets/e11edcef-6ee5-4ed8-b2c9-c5e401814e12" />
+<img width="1562" height="1375" alt="screencapture-localhost-8501-2026-04-16-18_57_30" src="https://github.com/user-attachments/assets/44d9b737-ed32-41ce-a27c-cb8e4f112ac8" />
+<img width="1562" height="1600" alt="screencapture-localhost-8501-2026-04-16-18_57_37" src="https://github.com/user-attachments/assets/2eef83f9-dda2-4e35-98e6-5631333a37f5" />
+
+
 ## What the app demonstrates
 
 LeakLab runs a gamified 6-level flow:
